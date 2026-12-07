@@ -1,0 +1,4 @@
+{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "9-1-2", "page": 757,
+ "calculation_type": "per_unit", "phase": "install", "misc_steel": true
+}

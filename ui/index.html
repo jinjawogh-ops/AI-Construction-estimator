@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="local-token" content="__LOCAL_TOKEN__"><title>공사설계 도우미 · TASK-024I-r4-unified</title><link rel="stylesheet" href="/style.css"><script src="/author.js" defer></script><script src="/manage.js" defer></script><script src="/app.js" defer></script></head>
+<body>
+<header class="top"><div class="brand"><span class="brand-mark" aria-hidden="true">설계</span><div><strong>공사설계 도우미</strong><small>TASK-024I-r4-unified</small></div></div><div class="top-right"><span class="local-tag"><i></i> PC 내부 실행</span><button id="new-design" class="secondary" disabled>새 공사설계</button><button id="save" class="secondary" disabled>초안 저장</button><button id="load" class="secondary" disabled>불러오기</button></div></header>
+<div class="layout"><aside class="design-sidebar">
+  <nav id="steps" aria-label="설계 진행"></nav>
+  <details id="manage-menu" class="sidebar-disclosure"><summary>자료·규칙 관리</summary><nav id="manage-nav" aria-label="자료·규칙 관리"></nav></details>
+  <details class="sidebar-disclosure"><summary>적용 기준과 용어</summary>
+   <div id="source-info">불러오는 중</div><p id="scope-info">검증 품셈 3개</p><p>AI 전송 기본 꺼짐</p>
+   <dl class="glossary"><dt>공량</dt><dd>작업에 필요한 사람·장비의 사용량</dd><dt>별도계상</dt><dd>기본 품셈과 구분해 따로 계산하는 비용</dd><dt>할증</dt><dd>기준에 해당하는 작업조건 때문에 기본 공량에 더하는 양</dd></dl>
+  </details>
+</aside><main><div id="alert" role="status" aria-live="polite"></div><div id="content"><p>로컬 자료를 준비하고 있습니다.</p></div></main></div>
+<dialog id="dialog"><div class="dialog-head"><strong id="dialog-title"></strong><button id="dialog-close" class="secondary">닫기</button></div><div id="dialog-body"></div></dialog>
+<footer>등록 품셈·노임으로 직접노무비를 산출하고 검토합니다.</footer>
+</body></html>
