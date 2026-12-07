@@ -1,0 +1,9 @@
+{
+ "spec":"rule-spec-v1","division":"공통","code":"2-7-5","page":105,"calculation_type":"per_unit","phase":"install_remove","table":1,
+ "roles":[{"match":"비계공","kind":"labor"},{"match":"보통인부","kind":"labor"}],
+ "conditions":[
+  {"key":"platform_height","label":"수평비계 발판까지의 높이(m)","notes":[1],"limit":"10m이하"},
+  {"key":"horizontal_volume","label":"천장 작업용이며 설치와 해체를 모두 하고, 발판면적(㎡) × 발판까지의 높이(m)로 물량을 산출했습니까?","options":["해당","확인 필요"],"required":"해당","notes":[1,2]}
+ ],
+ "notes":{"1":"applicability","2":"applicability","3":"includes","4":"separate_review"}
+}

@@ -1,0 +1,18 @@
+{
+ "spec": "rule-spec-v1",
+ "division": "유지관리",
+ "code": "4-1-6",
+ "page": 979,
+ "calculation_type": "per_unit",
+ "phase": "remove",
+ "table": 1,
+ "roles": [{"match": "기계설비공", "kind": "labor"}, {"match": "보통인부", "kind": "labor"}],
+ "selectors": [
+  {"key": "pump_kw", "label": "펌프 출력(kW, 원문 표의 '이하' 구간으로 선택)", "kind": "upto"}
+ ],
+ "conditions": [
+  {"key": "pump_type", "label": "해체 대상이 일반펌프(급수 또는 소방펌프)입니까? (공정용·특수 펌프는 출력이 같아도 해당 아님)", "options": ["급수 또는 소방펌프", "그 외 공정용·특수 펌프"], "required": "급수 또는 소방펌프", "notes": [1]},
+  {"key": "reuse_cut", "label": "재사용하지 않고 절단하여 해체합니까?", "options": ["재사용하지 않고 절단 해체", "그 외 방법(재사용 고려 등)"], "required": "재사용하지 않고 절단 해체", "notes": [1]}
+ ],
+ "notes": {"1": "applicability", "2": "includes", "3": "separate_review", "4": "separate_review", "5": "labor_percentage"}
+}

@@ -1,0 +1,4 @@
+{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "13-3-1", "page": 813,
+ "calculation_type": "per_unit", "phase": "install", "plant_insulation": "parts"
+}

@@ -1,0 +1,39 @@
+{
+  "spec": "rule-spec-v1",
+  "division": "건축",
+  "code": "11-2-6",
+  "page": 694,
+  "calculation_type": "per_unit",
+  "phase": "install",
+  "table": 1,
+  "roles": [
+    {
+      "match": "도장공",
+      "kind": "labor"
+    },
+    {
+      "match": "보통인부",
+      "kind": "labor"
+    }
+  ],
+  "notes": {
+    "1": "labor_surcharge",
+    "2": "applicability",
+    "3": "separate_review",
+    "4": "separate_review",
+    "5": "combined_cost_hold",
+    "6": "separate_review"
+  },
+  "adjustments": [
+    {
+      "key": "paint_ceiling",
+      "label": "공량을 산정하는 면이 천장입니까?",
+      "note": 1,
+      "options": [
+        "천장",
+        "천장 아님"
+      ],
+      "when": "천장"
+    }
+  ]
+}

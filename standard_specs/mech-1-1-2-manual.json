@@ -1,0 +1,6 @@
+{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "1-1-2", "page": 701,
+ "calculation_type": "daily_crew", "manual_pipe_crew": true, "phase": "install", "table": 1,
+ "notes": {"1": "info", "2": "info", "3": "info", "4": "applicability", "5": "includes", "6": "includes", "7": "separate_review", "8": "separate_review", "9": "labor_percentage", "10": "separate_review"},
+ "info_reasons": {"1": "연속 비고로 연결하는 원문 표시.", "2": "고소작업대·별도 위치 보정은 인력 옥내 일반배관 확인 범위에서 제외.", "3": "화장실·기계실·옥외 암거 시공률은 인력 옥내 일반배관 확인 범위에서 제외."}
+}

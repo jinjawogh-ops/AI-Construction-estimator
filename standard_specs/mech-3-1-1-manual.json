@@ -1,0 +1,6 @@
+{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "3-1-1", "page": 721,
+ "calculation_type": "daily_crew", "manual_pipe_crew": true, "phase": "install", "table": 1,
+ "notes": {"1": "info", "2": "applicability", "3": "includes"},
+ "info_reasons": {"1": "비고의 시공량 보정(기계실 -17%, 그루브조인트 -9%, 비닐감기 -13%, 마감재 미시공 +11%, PP Sheet 마감 -13%)은 일반마감 확인 범위에서 제외하고, 해당하면 계산을 보류한다."}
+}

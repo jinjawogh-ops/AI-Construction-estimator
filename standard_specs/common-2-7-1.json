@@ -1,0 +1,9 @@
+{
+ "spec": "rule-spec-v1", "division": "공통", "code": "2-7-1", "page": 103,
+ "calculation_type": "daily_crew", "phase": "install_remove", "table": 1, "quantity": {"unit":"㎡"},
+ "roles": [{"match":"비계공","kind":"labor"},{"match":"보통인부","kind":"labor"}],
+ "selectors": [{"key":"height_m","label":"설치 높이 (m, 원문 구간별)","kind":"band"}],
+ "conditions": [{"key":"double_row_full_cycle","label":"쌍줄 강관비계를 설치하고 같은 면적 전체를 해체하며, 입력 면적이 하나의 원문 높이 구간에 해당합니까?","options":["쌍줄·설치와 해체·단일 높이 구간 확인","다른 조건 또는 확인 필요"],"required":"쌍줄·설치와 해체·단일 높이 구간 확인","notes":[2,3]}],
+ "adjustments": [{"key":"site_net","label":"비계주위 보호망을 설치·해체합니까?","note":1,"options":["보호망 포함","보호망 없음"],"when":"보호망 없음"}],
+ "notes": {"1":"output_multiplier","2":"applicability","3":"applicability","4":"includes","5":"separate_review","6":"separate_review","7":"labor_percentage","8":"separate_review"}
+}

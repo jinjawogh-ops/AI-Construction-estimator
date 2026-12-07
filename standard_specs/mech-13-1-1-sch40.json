@@ -1,0 +1,5 @@
+{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "13-1-1", "page": 779,
+ "calculation_type": "per_unit", "phase": "install",
+ "plant_pipe_scope": {"first_mm": 15, "last_mm": 500, "next_page_mm": 125}
+}

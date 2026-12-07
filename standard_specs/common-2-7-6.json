@@ -1,0 +1,9 @@
+{
+ "spec":"rule-spec-v1","division":"공통","code":"2-7-6","page":105,"calculation_type":"per_unit","phase":"install_remove","table":1,
+ "roles":[{"match":"비계공","kind":"labor"},{"match":"보통인부","kind":"labor"}],
+ "selectors":[{"key":"mobile_height","label":"원문 표에 있는 조립말비계 높이","kind":"choice","values":["높이 2m","높이 4m"]}],
+ "conditions":[{"key":"mobile_cycle","label":"강관 조립말비계(이동식)의 1회 설치와 해체입니까?","options":["해당","확인 필요"],"required":"해당","notes":[1]}],
+ "notes":{"1":"applicability","2":"info","3":"separate_review"},
+ "info_reasons":{"2":"참고 재료량은 공량표와 분리해 별도로 검토합니다."},
+ "unused_tables":{"2":"재료량 참고표는 작업 인원 공량에 합산하지 않습니다."}
+}

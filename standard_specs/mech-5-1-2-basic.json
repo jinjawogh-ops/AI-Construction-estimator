@@ -1,0 +1,6 @@
+{
+ "spec":"rule-spec-v1","division":"기계설비","code":"5-1-2","page":731,"calculation_type":"per_unit","phase":"install","table":1,
+ "roles":[{"match":"배관공","kind":"labor"},{"match":"보통인부","kind":"labor"}],
+ "selectors":[{"key":"size_mm","label":"감압밸브장치 구경 (mm)","kind":"size"}],
+ "notes":{"1":"base_only","2":"applicability","3":"includes","4":"optional_analogy","5":"labor_percentage"}
+}

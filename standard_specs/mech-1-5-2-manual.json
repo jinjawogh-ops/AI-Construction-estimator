@@ -1,0 +1,6 @@
+{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "1-5-2", "page": 711,
+ "calculation_type": "daily_crew", "manual_pipe_crew": true, "phase": "install", "table": 1,
+ "notes": {"1": "info", "2": "applicability", "3": "includes", "4": "separate_review", "5": "separate_review", "6": "labor_percentage", "7": "separate_review"},
+ "info_reasons": {"1": "고소작업대 시공량 보정은 인력시공 확인 범위에서 제외."}
+}

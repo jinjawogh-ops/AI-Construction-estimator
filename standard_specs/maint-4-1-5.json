@@ -1,0 +1,17 @@
+{
+ "spec": "rule-spec-v1",
+ "division": "유지관리",
+ "code": "4-1-5",
+ "page": 979,
+ "calculation_type": "per_unit",
+ "phase": "remove",
+ "table": 1,
+ "roles": [{"match": "보온공", "kind": "labor"}, {"match": "보통인부", "kind": "labor"}],
+ "selectors": [
+  {"key": "material", "label": "덕트 보온재 종류", "kind": "choice", "values": ["고무발포보온재", "발포폴리에틸렌보온재", "유리면보온재(글라스울)"]}
+ ],
+ "conditions": [
+  {"key": "reuse_cut", "label": "보온재를 재사용하지 않고 절단하여 해체합니까?", "options": ["재사용하지 않고 절단 해체", "그 외 방법"], "required": "재사용하지 않고 절단 해체", "notes": [1]}
+ ],
+ "notes": {"1": "applicability", "2": "separate_review", "3": "separate_review"}
+}

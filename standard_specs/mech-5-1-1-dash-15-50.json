@@ -1,0 +1,9 @@
+{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "5-1-1", "page": 731,
+ "calculation_type": "per_unit", "phase": "install", "table": 1,
+ "roles": [{"match": "배관공", "kind": "labor"}],
+ "selectors": [{"key": "size_mm", "label": "일반 밸브 구경(mm, 원문 15∼25·32∼50 행)", "kind": "size"}],
+ "row_scope": ["ø15∼25", "32∼50"],
+ "dash_not_counted": "",
+ "notes": {"1": "includes", "2": "labor_percentage"}
+}

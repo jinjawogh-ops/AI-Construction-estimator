@@ -1,0 +1,24 @@
+{
+  "spec": "rule-spec-v1",
+  "division": "건축",
+  "code": "11-1-3",
+  "page": 692,
+  "calculation_type": "per_unit",
+  "phase": "install",
+  "table": 1,
+  "roles": [
+    {
+      "match": "도장공",
+      "kind": "labor"
+    },
+    {
+      "match": "보통인부",
+      "kind": "labor"
+    }
+  ],
+  "notes": {
+    "1": "applicability",
+    "2": "separate_review",
+    "3": "combined_cost_hold"
+  }
+}

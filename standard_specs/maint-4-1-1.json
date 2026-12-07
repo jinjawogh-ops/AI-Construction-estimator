@@ -1,0 +1,13 @@
+{
+ "spec": "rule-spec-v1", "division": "유지관리", "code": "4-1-1", "page": 977,
+ "calculation_type": "per_unit", "phase": "remove", "table": 1,
+ "roles": [{"match": "배관공", "kind": "labor"}, {"match": "보통인부", "kind": "labor"}],
+ "selectors": [
+  {"key": "size_mm", "label": "배관 호칭 구경(mm)", "kind": "size"},
+  {"key": "pipe_material", "label": "절단 해체할 관 재질", "kind": "choice", "values": ["강관", "동관"]}
+ ],
+ "conditions": [{"key": "reuse_cut", "label": "배관을 재사용하지 않고 절단해 해체합니까?",
+                 "options": ["재사용하지 않고 절단 해체", "다른 방법 또는 확인 필요"],
+                 "required": "재사용하지 않고 절단 해체", "notes": [1]}],
+ "notes": {"1": "applicability", "2": "includes", "3": "separate_review", "4": "separate_review", "5": "labor_percentage"}
+}

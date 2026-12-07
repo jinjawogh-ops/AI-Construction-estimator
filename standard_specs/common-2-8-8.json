@@ -1,0 +1,7 @@
+{
+ "spec":"rule-spec-v1","division":"공통","code":"2-8-8","page":109,"calculation_type":"per_unit","phase":"install_remove","table":1,
+ "roles":[{"match":"비계공","kind":"labor"}],
+ "conditions":[{"key":"net_separate","label":"비계주위 보호망의 설치와 해체이며, 다른 비계 품에 포함된 보호망 물량을 제외한 독립 산정 범위입니까?","options":["별도 범위 확인","포함 또는 확인 필요"],"required":"별도 범위 확인","notes":[1]}],
+ "notes":{"1":"applicability","2":"separate_review","3":"separate_review"},
+ "unused_tables":{"2":"재료량은 별도 자재 검토. 공량표에 합산하지 않습니다."}
+}

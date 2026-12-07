@@ -1,0 +1,15 @@
+{
+ "spec": "rule-spec-v1",
+ "division": "기계설비",
+ "code": "5-3-1",
+ "page": 732,
+ "calculation_type": "per_unit",
+ "phase": "install",
+ "table": 1,
+ "roles": [{"match": "배관공", "kind": "labor"}, {"match": "보통인부", "kind": "labor"}],
+ "selectors": [
+  {"key": "size_mm", "label": "배관 규격(mm)", "kind": "size"},
+  {"key": "joint_type", "label": "익스팬션조인트 형식", "kind": "choice", "values": ["복식", "단식"]}
+ ],
+ "notes": {"1": "includes", "2": "separate_review", "3": "labor_percentage"}
+}

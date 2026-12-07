@@ -1,0 +1,7 @@
+{
+ "spec": "rule-spec-v1", "division": "유지관리", "code": "4-1-7", "page": 979,
+ "calculation_type": "removal_ratio", "base_rule": "기계설비:5-1-1", "ratio_note": 6,
+ "unused_tables": {"1": "일반밸브 5-1-1은 재사용하지 않는 경우 [주]⑥을 우선 적용한다."},
+ "notes": {"1": "specific_priority", "2": "separate_cost_decision", "3": "info", "4": "separate_review", "5": "relocation", "6": "removal_ratio"},
+ "info_reasons": {"3": "[주]⑥ 철거율의 기준이 되는 신설 품을 설명한다."}
+}

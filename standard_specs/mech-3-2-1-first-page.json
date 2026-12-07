@@ -1,0 +1,9 @@
+﻿{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "3-2-1", "page": 722,
+ "calculation_type": "per_unit", "valve_insulation": true, "phase": "install", "table": 1,
+ "roles": [{"match":"보온공","kind":"labor"},{"match":"보통인부","kind":"labor"}],
+ "selectors": [{"key":"size_mm","label":"밸브 규격(mm)","kind":"size"},{"key":"thickness_mm","label":"보온 두께(mm)","kind":"upto"},{"key":"insulation_material","label":"보온재","kind":"choice","values":["고무발포보온재","발포폴리에틸렌보온재"]}],
+ "notes": {"1":"info","2":"info","3":"applicability","4":"includes","5":"info"},
+ "info_reasons": {"1":"다음 쪽에 이어지는 표 표시","2":"기계실은 적용 범위에서 제외","5":"부속품 할증률은 상한 이내 근거 입력·확인 후에만 적용"},
+ "unused_tables": {"2":"다음 쪽의 연속 표 범위는 별도 검증하기 전 보류"}
+}

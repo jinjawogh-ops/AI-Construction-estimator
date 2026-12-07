@@ -1,0 +1,16 @@
+{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "13-5-12", "page": 841,
+ "calculation_type": "per_unit", "phase": "install", "plant_pump_tables": true,
+ "roles": [{"match": "목공", "kind": "labor"}, {"match": "플랜트기계설치공", "kind": "labor"},
+           {"match": "인력운반공", "kind": "labor"}, {"match": "특별인부", "kind": "labor"}],
+ "selectors": [
+  {"key": "pump_type", "label": "펌프 형식(원문 표 제목)", "kind": "choice", "values": ["원심펌프(2단)", "Rotary Pump, Centrifugal pump(3,4 stage)"]},
+  {"key": "capacity", "label": "펌프 용량(㎥/hr, 원문 행)", "kind": "size"}
+ ],
+ "conditions": [{"key": "assembled_pump", "label": "조립된 펌프를 설치합니까? (현장 분해·조립·정비는 이 품이 아님)",
+                 "options": ["해당", "분해·정비 또는 확인 필요"], "required": "해당", "notes": [2]}],
+ "unused_tables": {"2": "원심펌프(2단 대용량): 직종 구성이 다르고(비계공·건설기계 운전) 2,001∼3,000·3,001∼4,000 행의 원문 계가 직종 합과 달라 계산 보류."},
+ "notes": {"1": "info", "2": "applicability", "3": "includes", "4": "includes", "5": "includes", "6": "includes",
+           "7": "separate_review", "8": "separate_review", "9": "separate_review"},
+ "info_reasons": {"1": "3번 표 제목이 주석 영역으로 읽힌 것. 표 판독기가 같은 제목을 표 위 원문에서 확인한다."}
+}

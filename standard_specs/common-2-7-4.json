@@ -1,0 +1,15 @@
+{
+ "spec": "rule-spec-v1",
+ "division": "공통",
+ "code": "2-7-4",
+ "page": 104,
+ "calculation_type": "per_unit",
+ "phase": "install_remove",
+ "table": 1,
+ "roles": [{"match": "비계공", "kind": "labor"}, {"match": "보통인부", "kind": "labor"}],
+ "selectors": [{"key": "height_m", "label": "비계 설치 높이(m)", "kind": "band"}],
+ "conditions": [
+  {"key": "full_cycle", "label": "이 물량의 설치와 해체를 모두 수행합니까? (표의 품은 '설치, 해체' 합산)", "options": ["설치와 해체 모두", "한쪽만"], "required": "설치와 해체 모두", "notes": [1]}
+ ],
+ "notes": {"1": "applicability", "2": "includes", "3": "separate_review", "4": "separate_review"}
+}

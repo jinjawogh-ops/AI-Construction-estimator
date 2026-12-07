@@ -1,0 +1,7 @@
+{
+ "spec":"rule-spec-v1","division":"기계설비","code":"10-2-1","page":763,"calculation_type":"per_unit","phase":"install","table":1,
+ "roles":[{"match":"배관공","kind":"labor"},{"match":"보통인부","kind":"labor"}],
+ "selectors":[{"key":"size_mm","label":"알람밸브 구경 (mm)","kind":"size"}],
+ "row_scope":["125","150"],
+ "notes":{"1":"applicability","2":"includes","3":"includes","4":"separate_review"}
+}

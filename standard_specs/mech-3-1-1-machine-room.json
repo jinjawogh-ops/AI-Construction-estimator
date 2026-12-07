@@ -1,0 +1,6 @@
+﻿{
+ "spec": "rule-spec-v1", "division": "기계설비", "code": "3-1-1", "page": 721,
+ "calculation_type": "daily_crew", "manual_pipe_crew": true, "insulation_machine_room": true, "phase": "install", "table": 1,
+ "notes": {"1": "info", "2": "applicability", "3": "includes"},
+ "info_reasons": {"1": "기계실 시공량 감산만 별도 규칙으로 처리하고 그루브조인트·비닐감기·마감재 보정은 이 범위에서 제외한다."}
+}

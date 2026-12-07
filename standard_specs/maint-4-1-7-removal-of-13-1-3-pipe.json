@@ -1,0 +1,6 @@
+{
+ "spec": "rule-spec-v1", "division": "유지관리", "code": "4-1-7", "page": 979,
+ "calculation_type": "removal_ratio", "base_rule": "기계설비:13-1-3", "table": 1, "ratio_category": "배관류",
+ "notes": {"1": "specific_priority", "2": "separate_cost_decision", "3": "info", "4": "separate_review", "5": "relocation", "6": "removal_ratio"},
+ "info_reasons": {"3": "기계설비 13-4-6(PDF 825쪽)은 유지관리 4-1-7 준용을 지시하고 [주]③은 설치품을 100%로 규정한다. 배관류 유사 적용 여부는 감독자가 확인한다."}
+}
